@@ -8,3 +8,9 @@
   <li>Projekte ins Auge fassen</li>
   <li>Modul 162 nachholen</li>
 </ul>
+
+<h2> 27.11.2026 </h2>
+<ul>
+  <li>An Schulprojekt weiterarbeiten (Noten-Berechner)</li>
+  <li>Persönliches Unity Projekt weiter bearbeiten</li>
+</ul>
