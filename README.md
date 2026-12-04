@@ -14,3 +14,8 @@
   <li>An Schulprojekt weiterarbeiten (Noten-Berechner)</li>
   <li>Persönliches Unity Projekt weiter bearbeiten</li>
 </ul>
+
+<h2>04.12.2026</h2>
+<ul>
+  <li>An Flappy-Bird Klon auf Unity weiter arbeiten</li>
+</ul>
