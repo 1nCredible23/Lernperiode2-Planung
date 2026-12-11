@@ -22,5 +22,6 @@
 
 <h2>11.12.2026</h2>
 <ul>
-  <li></li>
+  <li>Modul 162 lernen</li>
+  <li>An Spiel weiter programmieren</li>
 </ul>
