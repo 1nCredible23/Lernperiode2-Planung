@@ -19,3 +19,8 @@
 <ul>
   <li>An Flappy-Bird Klon auf Unity weiter arbeiten</li>
 </ul>
+
+<h2>11.12.2026</h2>
+<ul>
+  <li></li>
+</ul>
